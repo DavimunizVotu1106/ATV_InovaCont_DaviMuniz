@@ -125,3 +125,13 @@ hr {
     margin: 0 auto;
 }
 
+h2 {
+    text-align: center;
+    color: rgb(110, 110, 255);
+}
+
+footer {
+     background: linear-gradient(to right, #3b47f1, #6897fd);
+     padding: 15px;
+     color: white;
+}
