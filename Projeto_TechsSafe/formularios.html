@@ -1,11 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
-</head>
-<body>
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nosso contato</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+     <header>
+        <div clas="logo">
+        <img src="/images/images.jpeg">
+        </div>
+        <div class="lista">
+            <li><a href="/Projeto_TechsSafe/index.html">Home</a></li>
+            <li><a href="/index.html">Serviços</a></li>
+            <li><a href="/Projeto_TechsSafe/sobre.html">Sobre</a></li>
+            <li><a href="/Projeto_TechsSafe/formularios.html">Contato</a></li>
+        </div>
+    </header>
+    <!--Menu de navegação-->
+      <h1 id="contate">Nos contate para mais informações</h1>
+      <div class="menu-contato">
+      <div class="contatoempresa">
+        <!--Informaçoes de contato da empresa-->
+
+        <h2>Nosso Contato:</h2>
+
+        <p>Horário de atendimento: 09H-18H</p>
+        <p>Nosso telefone: (18) 99123-1423</p>
+        <p>Nosso WhatsApp: (18) 99123-1423</p>
+        <p>Nosso endereço: Rua aleatoria, 123 - 1155 DO ET</p>
+        <p>Nosso e-mail: 1155DoEt@email.com</p>
+        <p></p>
+      </div>
     
-</body>
+
+      <div class="formresponda">
+        <h2>Envie-nos uma mensagem</h2>
+        <form action="/meu-site/contato.html" method="post">
+          <label for="nome">Nome:</label>
+          <input type="text" id="nome" name="nome" placeholder="Nome Completo" required />
+          <p></p>
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" placeholder="Ex: 1155DoEt@email.com" required />
+          <p></p>
+          <label for="assunto">Assunto:</label>
+          <input type="text" id="assunto" name="assunto" placeholder="Ex: Dúvidas" required />
+          <p></p>
+          <select>
+            <option>Selecione...</option>
+            <option>Problema 1</option>
+            <option>Problema 2</option>
+            <option>Problema 3</option>
+          </select>
+          <P></P>
+          <label for="mensagem">Mensagem:</label>
+          <p></p>
+          <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+          <p></p>
+
+          <input id="enviar" type="submit" value="Enviar" />
+        </form>
+      </div>
+
+      <!--Link para voltar para a página principal-->
+    </div>
+      <p id="voltar"><a href="/meu-site/index.html"></a></p>
+    </main>
+
+    <!--Rodapé da página-->
+
+    <footer>
+      <p>&copy; Direitos Reservados. Contate: 1155DoEt@email.com 18-99123-1423</p>
+    </footer>
+  </body>
 </html>
