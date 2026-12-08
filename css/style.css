@@ -6,14 +6,17 @@ body {
 
 header {
     background: linear-gradient(to right, #3b47f1, #6897fd);
+    align-items: center;
+
 }
 
-header h1 {
+header p {
     vertical-align: middle;
     display: flex;
     flex-direction: row;
     color: white;
     font-size: 20px;
+    margin: 0;
 }
 header img {
  height: 70px;
@@ -234,6 +237,7 @@ footer {
     padding: 20px;
     border-radius: 20px;
     width: 700px;
+    transform: translateY(100px);
     transform: translateX(80%);
 }
 
