@@ -1,192 +1,194 @@
 body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
 }
 
 header {
-    background: linear-gradient(to right, #3b47f1, #6897fd);
-    align-items: center;
-
+  background: linear-gradient(to right, #3b47f1, #6897fd);
+  align-items: center;
 }
 
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .logo p {
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    font-weight: bold;
-    font-style: italic;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: bold;
+  font-style: italic;
 }
 
 header p {
-    vertical-align: middle;
-    display: flex;
-    flex-direction: row;
-    color: white;
-    font-size: 20px;
-    margin: 0;
+  vertical-align: middle;
+  display: flex;
+  flex-direction: row;
+  color: white;
+  font-size: 20px;
+  margin: 0;
 }
 header img {
- height: 70px;
- border-radius: 20px;
- padding: 10px;
+  height: 70px;
+  border-radius: 20px;
+  padding: 10px;
 }
 
 hr {
-    width: 90%;
-    border: 2px solid rgb(94, 94, 180);
+  width: 90%;
+  border: 2px solid rgb(94, 94, 180);
+  border-radius: 20px;
 }
 
 .lista {
-    display: flex;
-    justify-content: right;
-    list-style-type: none;
-    gap: 25px;
-    transform: translateY(-250%);
-    padding-right: 50px;
+  display: flex;
+  justify-content: right;
+  list-style-type: none;
+  gap: 25px;
+  transform: translateY(-250%);
+  padding-right: 50px;
+  font-weight: bold;
 }
 
 .lista a {
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
-    transition: 0.4s;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.4s;
 }
 
 .lista a:hover {
-    color: rgb(114, 247, 185);
+  color: rgb(114, 247, 185);
+}
+
+#parceiros {
+  border-radius: 5px;
+  background-color: #5962e0;
+  padding: 5px;
+}
+
+#parceiros:hover {
+  color: #5962e0;
+  background-color: white;
 }
 
 .banner {
-    display: flex;
-    justify-content: center;
+  display: flex;
+  justify-content: center;
 }
 .banner img {
-    display: flex;
-    height: 400px;
-    width: 60%;
-    padding-top: 15px;
-    align-items: center;
-    justify-content: center;
-    border-radius: 100px;
+  display: flex;
+  height: 400px;
+  width: 60%;
+  padding-top: 15px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 100px;
 }
 
-
 .menu-card {
-   width: 100%;
-   box-sizing: border-box;
-    display: block;
-    background-color: rgb(236, 238, 255);
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-    transition: 0.3s;
+  width: 100%;
+  box-sizing: border-box;
+  display: block;
+  background-color: rgb(236, 238, 255);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
 }
 
 .menu-card-image img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
 }
 
 .menu-card-content {
-    padding: 20px;
+  padding: 20px;
 }
 
 .menu-card-content h3 {
-    font-size: 24px;
-    color: #4b3b3b;
-    margin-bottom: 10px;
-    text-align: center;
+  font-size: 24px;
+  color: #4b3b3b;
+  margin-bottom: 10px;
+  text-align: center;
 }
 
 .menu-card-content p {
-    color: #6b5b5b;
-    line-height: 1.5;
-    margin-bottom: 10px;
-    text-align: center;
-    font-weight: bold;
+  color: #6b5b5b;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  text-align: center;
+  font-weight: bold;
 }
 
 .menu-card-content span {
-    color: #e88ca5;
-    font-size: 20px;
-    font-weight: bold;
+  color: #e88ca5;
+  font-size: 20px;
+  font-weight: bold;
 }
 
 .menu-card:hover {
-    transform: translateY(-5px);
+  transform: translateY(-5px);
 }
 
 .menu-card-image img {
-    width: 120px;
-    height: 90px;
-    object-fit:contain;
-    display: block;
-    transform: translateX(190px);
+  width: 120px;
+  height: 90px;
+  object-fit: contain;
+  display: block;
+  transform: translateX(190px);
 }
 
 .menu-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    width: 1500px;
-    max-width: 1500px;
-    margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  width: 1500px;
+  max-width: 1500px;
+  margin: 0 auto;
 }
 
 h2 {
-    text-align: center;
-    color: rgb(110, 110, 255);
+  text-align: center;
+  color: rgb(110, 110, 255);
 }
 
 footer {
-     background: linear-gradient(to right, #3b47f1, #6897fd);
-     padding: 15px;
-     color: white;
+  background: linear-gradient(to right, #3b47f1, #6897fd);
+  padding: 15px;
+  color: white;
+  margin-top: auto;
 }
 
-/*Informações de contato da empresa*/
+#contatofooter {
+  color: white;
+  text-decoration: none;
+}
+
 .contatoempresa {
   background-color: rgb(235, 237, 255);
-    padding: 20px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-    font-weight: bold;
-    width: 500px;
-    height: 240px;
-    border-radius: 15px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-    border-bottom: 3px solid #473bf1;
-    transform: translateY(-250px);
+  padding: 20px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-weight: bold;
+  width: 500px;
+  height: 240px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 3px solid #473bf1;
+  transform: translateY(-250px);
 }
-
-.contatoempresa1 {
-  background-color: rgb(235, 237, 255);
-    margin-left: 310px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-    font-weight: bold;
-    width: 1300px;
-    height: 500px;
-    border-radius: 15px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-    border-bottom: 3px solid #473bf1;
-    transform: translateY(-370px);
-}
-
 
 .contatoempresa h2 {
-  color:#786ffc;
+  color: #786ffc;
 }
 
 #contate {
-  color:#786ffc;
+  color: #786ffc;
   text-align: center;
   transform: translateY(50px);
 }
@@ -196,19 +198,18 @@ footer {
   gap: 200px;
 }
 
-/*Formulário que deve ser preenchido pelo usuário*/
 .formresponda {
-   background-color: rgb(235, 237, 255);
-    padding: 20px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-    font-weight: bold;
-    width: 500px;
-    height: 476px;
-    border-radius: 15px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-    border-bottom: 3px solid #473bf1;
-    transform: translateY(-250px);
+  background-color: rgb(235, 237, 255);
+  padding: 20px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-weight: bold;
+  width: 500px;
+  height: 525px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 3px solid #473bf1;
+  transform: translateY(-250px);
 }
 
 .menu-contato hr {
@@ -217,7 +218,7 @@ footer {
 }
 
 .formresponda h2 {
-  color:#786ffc;
+  color: #786ffc;
 }
 
 /*Estilização dos campos*/
@@ -251,57 +252,69 @@ footer {
   padding: 9px;
   width: 90px;
   font-size: 17px;
-  background-color:#5c51f1;
+  background-color: #5c51f1;
   border: none;
   transition: 0.3s;
 }
 
 #enviar:hover {
   background-color: rgb(176, 255, 248);
-  color:#12089c;
+  color: #12089c;
 }
 
 .sobrenos {
-    background-color: #f9f8ff;
-    padding: 20px;
-    border-radius: 20px;
-    width: 700px;
-    transform: translateY(100px);
-    transform: translateX(80%);
+  display: flex;
+}
+
+.sobrenos img {
+  height: 550px;
+}
+
+.missao {
+  display: flex;
+}
+
+.missao h3 {
+  font-size: 30px;
 }
 
 .sobrenos h1 {
-    font-size: 20px;
-    line-height: 2;
+  font-size: 20px;
+  line-height: 2;
+}
+
+.rodapesobre {
+  padding-top: 300px;
 }
 
 .linhacontato {
-    transform: translateY(-450px);
+  transform: translateY(-450px);
 }
 
 .contatoempresa1 {
-    background-color: rgb(235, 237, 255);
-    padding: 20px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-    font-weight: bold;
-    width: 1200px;
-    height: 650px;
-    border-radius: 15px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
-    border-bottom: 3px solid #473bf1;
-    transform: translateY(-360px);
+  background-color: rgb(235, 237, 255);
+  padding: 20px;
+  margin-left: 310px;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  font-weight: bold;
+  width: 1200px;
+  height: 670px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-bottom: 3px solid #473bf1;
+  transform: translateY(-360px);
 }
 
 .contatoempresa1 input {
   width: 100%;
   border: 2px solid #786ffc;
   border-radius: 7px;
-  padding: 5px; 
+  padding: 5px;
 }
 
 .contatoempresa1 textarea {
-    width: 100%;
+  width: 100%;
   height: 50px;
   resize: none;
   border: 2px solid #786ffc;
@@ -310,8 +323,115 @@ footer {
 }
 
 .contatoempresa1 select {
-    width: 100%;
+  width: 100%;
   border: 2px solid #786ffc;
   border-radius: 7px;
-  padding: 5px; 
+  padding: 5px;
+}
+
+#parceria {
+  color: #5962e0;
+  font-weight: bold;
+  font-size: 60px;
+  text-align: center;
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+#parcelinha {
+  width: 40%;
+  border: 2px solid rgb(94, 94, 180);
+}
+
+.inova {
+  border-radius: 20px;
+  background-color: #f9f8ff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 1580px;
+  width: 100%;
+  margin: 30px auto;
+  display: flex;
+  gap: 20px;
+  width: 1600px;
+  padding-bottom: 110px;
+  box-sizing: border-box;
+}
+
+.inova1 {
+  max-width: 1700px;
+  width: 100%;
+  margin: 30px auto;
+  display: flex;
+  gap: 20px;
+  width: 1600px;
+  padding-bottom: 110px;
+  box-sizing: border-box;
+}
+
+.inova2 {
+  max-width: 1700px;
+  width: 100%;
+  margin: 30px auto;
+  display: flex;
+  gap: 20px;
+  width: 1600px;
+  padding-bottom: 110px;
+  box-sizing: border-box;
+}
+
+.inova1 img {
+  height: 550px;
+  transform: translateX(100px);
+}
+
+.inova2 img {
+  height: 550px;
+  transform: translateX(800px);
+}
+
+.inovabox2 h3 {
+  font-size: 40px;
+  color: #4850c2;
+  text-align: center;
+}
+
+.inovabox1 {
+  width: 500px;
+  line-height: 1.8;
+  text-align: justify;
+  transform: translate(300px, 100px);
+}
+
+.inovabox2 {
+  width: 500px;
+  line-height: 1.8;
+  text-align: justify;
+  transform: translate(-500px, 100px);
+}
+
+.inovabox1 h3 {
+  font-size: 40px;
+  color: #4850c2;
+  text-align: center;
+}
+
+.inova img {
+  height: 320px;
+  border-radius: 40px;
+  transform: translate(160px, 100px);
+}
+
+.inovabox h3 {
+  text-align: center;
+  font-size: 30px;
+  color: #4850c2;
+  
+}
+
+.inovabox {
+  width: 400px;
+  line-height: 1.8;
+  text-align: justify;
+  transform: translateX(360px);
 }
