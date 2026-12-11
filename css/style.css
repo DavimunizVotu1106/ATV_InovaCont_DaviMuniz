@@ -57,10 +57,12 @@ hr {
   text-decoration: none;
   font-size: 18px;
   transition: 0.4s;
+  padding: 5px;
 }
 
 .lista a:hover {
-  color: rgb(114, 247, 185);
+  background-color:#5962e06c;
+  border-radius: 5px;
 }
 
 #parceiros {
